@@ -21,5 +21,5 @@ class Playlist:
         
     def count(self): 
         return len(self.list)
-    
-    #idk what to do with it now
+#idk what to do with it now <3
+#kulang ba? shhshshshshsh
